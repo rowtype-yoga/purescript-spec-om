@@ -1,0 +1,6 @@
+node_modules/
+.spago/
+output/
+.psci_modules/
+.psc-ide-port
+.DS_Store
